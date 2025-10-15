@@ -1,0 +1,6 @@
+print("Enter your full name")
+name = input()
+print("Enter your year of birth")
+birth_year = input()
+age = 2025 - int(birth_year)
+print("Your name is", name, "and you are", age, "years old")
